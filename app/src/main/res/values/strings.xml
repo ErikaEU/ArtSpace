@@ -1,11 +1,11 @@
 <resources>
     <string name="app_name" translatable="false">Art Space</string>
-    <string name="denji">Denji</string>
-    <string name="denji_year">2023</string>
-    <string name="zero_two">Zero Two</string>
-    <string name="zero_two_year">2021</string>
-    <string name="sanji">Sanji</string>
-    <string name="sanji_year">2022</string>
-    <string name="naruto">Naruto</string>
-    <string name="naruto_year">2020</string>
+    <string name="snoopy">Snoopy</string>
+    <string name="snoopy_year">1950</string>
+    <string name="peanuts">Peanuts</string>
+    <string name="peanuts_year">1952</string>
+    <string name="andy">Andy</string>
+    <string name="andy_year">1951</string>
+    <string name="olaf">Olaf</string>
+    <string name="olaf_year">1960</string>
 </resources>

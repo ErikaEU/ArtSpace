@@ -37,17 +37,18 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun ArtSpaceScreen(modifier: Modifier = Modifier) {
-	val firstArtwork = R.drawable.denji_face
-	val secondArtwork = R.drawable.zero_two_face
-	val thirdArtwork = R.drawable.sanji_face
-	val fourthArtwork = R.drawable.naruto_face
+	val firstArtwork = R.drawable.snoopy
+	val secondArtwork = R.drawable.peanuts
+	val thirdArtwork = R.drawable.andy
+	val fourthArtwork = R.drawable.olaf
+
 
 	var title by remember {
-		mutableStateOf(R.string.denji)
+		mutableStateOf(R.string.snoopy)
 	}
 
 	var year by remember {
-		mutableStateOf(R.string.denji_year)
+		mutableStateOf(R.string.snoopy_year)
 	}
 
 	var currentArtwork by remember {
@@ -78,23 +79,23 @@ fun ArtSpaceScreen(modifier: Modifier = Modifier) {
 					when (currentArtwork) {
 						firstArtwork -> {
 							currentArtwork = fourthArtwork
-							title = R.string.naruto
-							year = R.string.naruto_year
+							title = R.string.olaf
+							year = R.string.olaf_year
 						}
 						secondArtwork -> {
 							currentArtwork = firstArtwork
-							title = R.string.denji
-							year = R.string.denji_year
+							title = R.string.snoopy
+							year = R.string.snoopy_year
 						}
 						thirdArtwork -> {
 							currentArtwork = secondArtwork
-							title = R.string.zero_two
-							year = R.string.zero_two_year
+							title = R.string.peanuts
+							year = R.string.peanuts_year
 						}
 						else -> {
 							currentArtwork = thirdArtwork
-							title = R.string.sanji
-							year = R.string.sanji_year
+							title = R.string.andy
+							year = R.string.andy_year
 						}
 					}
 				},
@@ -121,23 +122,23 @@ fun ArtSpaceScreen(modifier: Modifier = Modifier) {
 					when (currentArtwork) {
 						firstArtwork -> {
 							currentArtwork = secondArtwork
-							title = R.string.zero_two
-							year = R.string.zero_two_year
+							title = R.string.peanuts
+							year = R.string.peanuts_year
 						}
 						secondArtwork -> {
 							currentArtwork = thirdArtwork
-							title = R.string.sanji
-							year = R.string.sanji_year
+							title = R.string.andy
+							year = R.string.andy_year
 						}
 						thirdArtwork -> {
 							currentArtwork = fourthArtwork
-							title = R.string.naruto
-							year = R.string.naruto_year
+							title = R.string.olaf
+							year = R.string.olaf_year
 						}
 						else -> {
 							currentArtwork = firstArtwork
-							title = R.string.denji
-							year = R.string.denji_year
+							title = R.string.snoopy
+							year = R.string.snoopy_year
 						}
 					}
 				},
@@ -168,7 +169,7 @@ fun ArtworkDisplay(
 ) {
 	Image(
 		painter = painterResource(currentArtwork),
-		contentDescription = stringResource(id = R.string.zero_two),
+		contentDescription = stringResource(id = R.string.snoopy),
 		modifier = modifier.fillMaxWidth(),
 		contentScale = ContentScale.FillWidth
 	)
